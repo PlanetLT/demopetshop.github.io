@@ -15,7 +15,7 @@ const Navbar = () => {
     <nav className="fixed top-0 left-0 right-0 z-50 bg-card/90 backdrop-blur-md border-b border-border">
       <div className="container mx-auto flex items-center justify-between py-4 px-4">
         <a href="#home" className="font-display text-2xl font-bold text-foreground">
-          🐾 Pet Spa <span className="text-primary">&</span> Store
+          🐾 DEMO Pet Shop <span className="text-primary">&</span> Spa
         </a>
 
         {/* Desktop */}
@@ -30,7 +30,7 @@ const Navbar = () => {
             </a>
           ))}
           <a
-            href="tel:+919390937023"
+            href="tel:+959402180580"
             className="flex items-center gap-2 bg-primary text-primary-foreground px-5 py-2.5 rounded-full font-semibold hover:bg-coral-hover transition-colors"
           >
             <Phone size={16} />
@@ -58,7 +58,7 @@ const Navbar = () => {
             </a>
           ))}
           <a
-            href="tel:+919390937023"
+            href="tel:+959402180580"
             className="mt-2 flex items-center justify-center gap-2 bg-primary text-primary-foreground px-5 py-2.5 rounded-full font-semibold"
           >
             <Phone size={16} />

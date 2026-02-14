@@ -18,7 +18,7 @@ const ContactSection = () => {
               </div>
               <div>
                 <h4 className="font-display font-bold text-foreground">Our Location</h4>
-                <p className="text-muted-foreground text-sm">Hyderabad, Telangana, India</p>
+                <p className="text-muted-foreground text-sm">Khat Tar St, Kyaikto, Myanmar</p>
               </div>
             </div>
             <div className="flex items-start gap-4">
@@ -27,7 +27,7 @@ const ContactSection = () => {
               </div>
               <div>
                 <h4 className="font-display font-bold text-foreground">Phone</h4>
-                <a href="tel:+919390937023" className="text-muted-foreground text-sm hover:text-primary">+91 93909 37023</a>
+                <a href="tel:+959402180580" className="text-muted-foreground text-sm hover:text-primary">+95 9 40218 0580</a>
               </div>
             </div>
             <div className="flex items-start gap-4">
@@ -36,7 +36,7 @@ const ContactSection = () => {
               </div>
               <div>
                 <h4 className="font-display font-bold text-foreground">Email</h4>
-                <p className="text-muted-foreground text-sm">info@petspaandstore.com</p>
+                <p className="text-muted-foreground text-sm">info@demopetshop.com</p>
               </div>
             </div>
             <div className="flex items-start gap-4">
@@ -45,7 +45,7 @@ const ContactSection = () => {
               </div>
               <div>
                 <h4 className="font-display font-bold text-foreground">Working Hours</h4>
-                <p className="text-muted-foreground text-sm">Mon - Sun: 9:00 AM - 8:00 PM</p>
+                <p className="text-muted-foreground text-sm">Mon - Sun: 9:00 AM - 7:00 PM</p>
               </div>
             </div>
           </div>
