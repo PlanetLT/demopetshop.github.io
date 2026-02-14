@@ -12,7 +12,7 @@ const HeroSection = () => {
         {/* Left content */}
         <div className="flex-1 space-y-6 text-center lg:text-left animate-fade-in-up">
           <span className="inline-block border border-border rounded-full px-4 py-1.5 text-sm font-body font-semibold text-muted-foreground">
-            Pet Spa and Store
+            DEMO Pet Shop, Spa & Hotel
           </span>
           <h1 className="font-display text-5xl md:text-7xl font-bold text-foreground leading-tight">
             Your Pet's Happiness, Our Priority.
