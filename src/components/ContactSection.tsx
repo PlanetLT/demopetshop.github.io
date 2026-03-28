@@ -122,7 +122,7 @@ const ContactSection = () => {
         <div className="max-w-5xl mx-auto mt-12">
           <div className="rounded-2xl overflow-hidden shadow-md">
             <iframe
-              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3834.!2d97.0095!3d17.3075!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x30c0e1a1a1a1a1a1%3A0x0!2sDEMO+Pet+Shop!5e0!3m2!1sen!2smm!4v1"
+              src="https://www.google.com/maps/embed/v1/place?key=AIzaSyBFw0Qbyq9zTFTd-tUY6dZWTgaQzuU17R8&q=DEMO+Pet+Shop+Spa+Hotel,Khat+Tar+St,Kyaikto,Myanmar&zoom=15"
               width="100%"
               height="350"
               style={{ border: 0 }}
