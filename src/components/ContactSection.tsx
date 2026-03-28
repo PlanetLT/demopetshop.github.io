@@ -1,6 +1,19 @@
 import { MapPin, Phone, Mail, Clock } from "lucide-react";
+import { useState } from "react";
 
 const ContactSection = () => {
+  const [name, setName] = useState("");
+  const [phone, setPhone] = useState("");
+  const [service, setService] = useState("Pet Grooming");
+  const [message, setMessage] = useState("");
+
+  const handleSubmit = (e: React.FormEvent) => {
+    e.preventDefault();
+    const subject = encodeURIComponent(`Inquiry: ${service}`);
+    const body = encodeURIComponent(`Name: ${name}\nPhone: ${phone}\nService: ${service}\n\n${message}`);
+    window.location.href = `mailto:info@demopetshop.com?subject=${subject}&body=${body}`;
+  };
+
   return (
     <section id="contact" className="py-20 bg-cream">
       <div className="container mx-auto px-4">
@@ -50,31 +63,39 @@ const ContactSection = () => {
             </div>
           </div>
 
-          {/* Form */}
-          <form className="bg-card rounded-2xl p-6 shadow-md space-y-4" onSubmit={(e) => e.preventDefault()}>
+          <form className="bg-card rounded-2xl p-6 shadow-md space-y-4" onSubmit={handleSubmit}>
             <div>
               <label className="block text-sm font-semibold text-foreground mb-1">Your Name</label>
               <input
                 type="text"
+                value={name}
+                onChange={(e) => setName(e.target.value)}
                 className="w-full rounded-lg border border-input bg-background px-4 py-2.5 text-sm focus:outline-none focus:ring-2 focus:ring-ring"
                 placeholder="John Doe"
+                required
               />
             </div>
             <div>
               <label className="block text-sm font-semibold text-foreground mb-1">Phone Number</label>
               <input
                 type="tel"
+                value={phone}
+                onChange={(e) => setPhone(e.target.value)}
                 className="w-full rounded-lg border border-input bg-background px-4 py-2.5 text-sm focus:outline-none focus:ring-2 focus:ring-ring"
-                placeholder="+91 XXXXX XXXXX"
+                placeholder="+95 XXXXX XXXXX"
+                required
               />
             </div>
             <div>
               <label className="block text-sm font-semibold text-foreground mb-1">Service Required</label>
-              <select className="w-full rounded-lg border border-input bg-background px-4 py-2.5 text-sm focus:outline-none focus:ring-2 focus:ring-ring">
+              <select
+                value={service}
+                onChange={(e) => setService(e.target.value)}
+                className="w-full rounded-lg border border-input bg-background px-4 py-2.5 text-sm focus:outline-none focus:ring-2 focus:ring-ring"
+              >
                 <option>Pet Grooming</option>
                 <option>Pet Boarding</option>
                 <option>Pet Day Care</option>
-                <option>Animal Pharmacy</option>
                 <option>Home Services</option>
               </select>
             </div>
@@ -82,6 +103,8 @@ const ContactSection = () => {
               <label className="block text-sm font-semibold text-foreground mb-1">Message</label>
               <textarea
                 rows={3}
+                value={message}
+                onChange={(e) => setMessage(e.target.value)}
                 className="w-full rounded-lg border border-input bg-background px-4 py-2.5 text-sm focus:outline-none focus:ring-2 focus:ring-ring resize-none"
                 placeholder="Tell us about your pet..."
               />
