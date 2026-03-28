@@ -19,11 +19,6 @@ const services = [
     description: "A loving and secure environment where your pets feel right at home while you're away.",
     image: serviceDaycare,
   },
-  {
-    title: "Animal Pharmacy",
-    description: "Fully stocked pharmacy with prescription medications and supplements for your pet's health needs.",
-    image: servicePharmacy,
-  },
 ];
 
 const ServicesSection = () => {
