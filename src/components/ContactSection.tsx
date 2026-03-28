@@ -116,9 +116,26 @@ const ContactSection = () => {
               Send Message
             </button>
           </form>
-        </div>
       </div>
-    </section>
+
+        {/* Map */}
+        <div className="max-w-5xl mx-auto mt-12">
+          <div className="rounded-2xl overflow-hidden shadow-md">
+            <iframe
+              src="https://maps.google.com/maps?q=DEMO+Pet+Shop+Spa+Hotel,Khat+Tar+St,Kyaikto,Myanmar&output=embed"
+              width="100%"
+              height="350"
+              style={{ border: 0 }}
+              allowFullScreen
+              loading="lazy"
+              referrerPolicy="no-referrer-when-downgrade"
+              title="DEMO Pet Shop, Spa & Hotel Location"
+              className="w-full"
+            />
+          </div>
+        </div>
+    </div>
+  </section>
   );
 };
 
