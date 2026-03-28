@@ -63,31 +63,39 @@ const ContactSection = () => {
             </div>
           </div>
 
-          {/* Form */}
-          <form className="bg-card rounded-2xl p-6 shadow-md space-y-4" onSubmit={(e) => e.preventDefault()}>
+          <form className="bg-card rounded-2xl p-6 shadow-md space-y-4" onSubmit={handleSubmit}>
             <div>
               <label className="block text-sm font-semibold text-foreground mb-1">Your Name</label>
               <input
                 type="text"
+                value={name}
+                onChange={(e) => setName(e.target.value)}
                 className="w-full rounded-lg border border-input bg-background px-4 py-2.5 text-sm focus:outline-none focus:ring-2 focus:ring-ring"
                 placeholder="John Doe"
+                required
               />
             </div>
             <div>
               <label className="block text-sm font-semibold text-foreground mb-1">Phone Number</label>
               <input
                 type="tel"
+                value={phone}
+                onChange={(e) => setPhone(e.target.value)}
                 className="w-full rounded-lg border border-input bg-background px-4 py-2.5 text-sm focus:outline-none focus:ring-2 focus:ring-ring"
-                placeholder="+91 XXXXX XXXXX"
+                placeholder="+95 XXXXX XXXXX"
+                required
               />
             </div>
             <div>
               <label className="block text-sm font-semibold text-foreground mb-1">Service Required</label>
-              <select className="w-full rounded-lg border border-input bg-background px-4 py-2.5 text-sm focus:outline-none focus:ring-2 focus:ring-ring">
+              <select
+                value={service}
+                onChange={(e) => setService(e.target.value)}
+                className="w-full rounded-lg border border-input bg-background px-4 py-2.5 text-sm focus:outline-none focus:ring-2 focus:ring-ring"
+              >
                 <option>Pet Grooming</option>
                 <option>Pet Boarding</option>
                 <option>Pet Day Care</option>
-                
                 <option>Home Services</option>
               </select>
             </div>
@@ -95,6 +103,8 @@ const ContactSection = () => {
               <label className="block text-sm font-semibold text-foreground mb-1">Message</label>
               <textarea
                 rows={3}
+                value={message}
+                onChange={(e) => setMessage(e.target.value)}
                 className="w-full rounded-lg border border-input bg-background px-4 py-2.5 text-sm focus:outline-none focus:ring-2 focus:ring-ring resize-none"
                 placeholder="Tell us about your pet..."
               />
