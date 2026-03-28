@@ -74,7 +74,7 @@ const ContactSection = () => {
                 <option>Pet Grooming</option>
                 <option>Pet Boarding</option>
                 <option>Pet Day Care</option>
-                <option>Animal Pharmacy</option>
+                
                 <option>Home Services</option>
               </select>
             </div>
