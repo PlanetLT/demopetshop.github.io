@@ -1,7 +1,7 @@
 import serviceGrooming from "@/assets/service-grooming.jpg";
 import serviceFood from "@/assets/service-food.jpg";
 import serviceDaycare from "@/assets/service-daycare.jpg";
-import servicePharmacy from "@/assets/service-pharmacy.jpg";
+
 
 const services = [
   {
