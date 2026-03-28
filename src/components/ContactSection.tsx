@@ -1,6 +1,19 @@
 import { MapPin, Phone, Mail, Clock } from "lucide-react";
+import { useState } from "react";
 
 const ContactSection = () => {
+  const [name, setName] = useState("");
+  const [phone, setPhone] = useState("");
+  const [service, setService] = useState("Pet Grooming");
+  const [message, setMessage] = useState("");
+
+  const handleSubmit = (e: React.FormEvent) => {
+    e.preventDefault();
+    const subject = encodeURIComponent(`Inquiry: ${service}`);
+    const body = encodeURIComponent(`Name: ${name}\nPhone: ${phone}\nService: ${service}\n\n${message}`);
+    window.location.href = `mailto:info@demopetshop.com?subject=${subject}&body=${body}`;
+  };
+
   return (
     <section id="contact" className="py-20 bg-cream">
       <div className="container mx-auto px-4">
