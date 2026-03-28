@@ -4,44 +4,44 @@ const individualPricing = [
   {
     title: "3-Months-Old Breeds",
     items: [
-      { emoji: "🛁", label: "Normal Bathing", price: "₹399" },
-      { emoji: "🫧", label: "Foam Bathing", price: "₹499" },
-      { emoji: "✂️", label: "Nail Cutting", price: "₹100" },
-      { emoji: "👂", label: "Ear Cleaning", price: "₹100" },
-      { emoji: "🐶", label: "Basic Face Cut", price: "₹100" },
-      { emoji: "🐾", label: "Under Paws", price: "₹100" },
+      { emoji: "🛁", label: "Normal Bathing", price: "399 Ks" },
+      { emoji: "🫧", label: "Foam Bathing", price: "499 Ks" },
+      { emoji: "✂️", label: "Nail Cutting", price: "100 Ks" },
+      { emoji: "👂", label: "Ear Cleaning", price: "100 Ks" },
+      { emoji: "🐶", label: "Basic Face Cut", price: "100 Ks" },
+      { emoji: "🐾", label: "Under Paws", price: "100 Ks" },
     ],
-    package: { label: "Complete Grooming Package", price: "₹699" },
-    savings: "Save ₹599",
+    package: { label: "Complete Grooming Package", price: "699 Ks" },
+    savings: "Save 599 Ks",
   },
   {
     title: "Small & Medium Breeds",
     featured: true,
     items: [
-      { emoji: "🛁", label: "Bathing & Blow Dry", price: "₹599" },
-      { emoji: "✂️", label: "Grooming/Hair Cut", price: "₹799" },
-      { emoji: "🧴", label: "Medicated Bathing", price: "₹699" },
-      { emoji: "✂️", label: "Nail Cutting, Grinding & Hygiene Trim", price: "₹150" },
-      { emoji: "👂", label: "Ear Cleaning", price: "₹100" },
-      { emoji: "🐾", label: "Under Paws", price: "₹150" },
-      { emoji: "🪥", label: "Teeth Brushing", price: "₹150" },
+      { emoji: "🛁", label: "Bathing & Blow Dry", price: "599 Ks" },
+      { emoji: "✂️", label: "Grooming/Hair Cut", price: "799 Ks" },
+      { emoji: "🧴", label: "Medicated Bathing", price: "699 Ks" },
+      { emoji: "✂️", label: "Nail Cutting, Grinding & Hygiene Trim", price: "150 Ks" },
+      { emoji: "👂", label: "Ear Cleaning", price: "100" },
+      { emoji: "🐾", label: "Under Paws", price: "150 Ks" },
+      { emoji: "🪥", label: "Teeth Brushing", price: "150 Ks" },
     ],
-    package: { label: "Complete Grooming Package", price: "₹1,499" },
-    savings: "Save ₹1,148",
+    package: { label: "Complete Grooming Package", price: "1,499 Ks" },
+    savings: "Save 1,148 Ks",
   },
   {
     title: "Large Breeds",
     items: [
-      { emoji: "🛁", label: "Bathing & Blow Dry", price: "₹699" },
-      { emoji: "✂️", label: "Grooming/Hair Cut", price: "₹999" },
-      { emoji: "🧴", label: "Medicated Bathing", price: "₹799" },
-      { emoji: "✂️", label: "Nail Cutting, Grinding & Hygiene Trim", price: "₹150" },
-      { emoji: "👂", label: "Ear Cleaning", price: "₹100" },
-      { emoji: "🐾", label: "Under Paws", price: "₹150" },
-      { emoji: "🪥", label: "Teeth Brushing", price: "₹150" },
+      { emoji: "🛁", label: "Bathing & Blow Dry", price: "699 Ks" },
+      { emoji: "✂️", label: "Grooming/Hair Cut", price: "999 Ks" },
+      { emoji: "🧴", label: "Medicated Bathing", price: "799 Ks" },
+      { emoji: "✂️", label: "Nail Cutting, Grinding & Hygiene Trim", price: "150 Ks" },
+      { emoji: "👂", label: "Ear Cleaning", price: "100 Ks" },
+      { emoji: "🐾", label: "Under Paws", price: "150 Ks" },
+      { emoji: "🪥", label: "Teeth Brushing", price: "150 Ks" },
     ],
-    package: { label: "Complete Grooming Package", price: "₹1,699" },
-    savings: "Save ₹1,348",
+    package: { label: "Complete Grooming Package", price: "1,699 Ks" },
+    savings: "Save 1,348 Ks",
   },
 ];
 
@@ -77,8 +77,8 @@ const boardingPricing = [
   {
     title: "Small & Medium Breeds",
     items: [
-      { emoji: "🏠", label: "Full Day Boarding (Including Food)", price: "₹699" },
-      { emoji: "🕐", label: "Half Day Boarding (Including Food)", price: "₹499" },
+      { emoji: "🏠", label: "Full Day Boarding (Including Food)", price: "699 Ks" },
+      { emoji: "🕐", label: "Half Day Boarding (Including Food)", price: "499 Ks" },
     ],
     bonuses: [
       "Boarding 5+ days – 50% off Bathing & Nail Cutting",
@@ -88,8 +88,8 @@ const boardingPricing = [
   {
     title: "Large Breeds",
     items: [
-      { emoji: "🏠", label: "Full Day Boarding (Including Food)", price: "₹799" },
-      { emoji: "🕐", label: "Half Day Boarding (Including Food)", price: "₹599" },
+      { emoji: "🏠", label: "Full Day Boarding (Including Food)", price: "799 Ks" },
+      { emoji: "🕐", label: "Half Day Boarding (Including Food)", price: "599 Ks" },
     ],
     bonuses: [
       "Boarding 5+ days – 50% off Bathing & Nail Cutting",
@@ -166,7 +166,7 @@ const PricingSection = () => {
             >
               <h4 className="font-display text-xl font-bold text-foreground mb-2">{pkg.title}</h4>
               <div className="mb-4">
-                <span className="text-sm text-muted-foreground">₹</span>
+                <span className="text-sm text-muted-foreground">Ks</span>
                 <span className="font-display text-4xl font-bold text-primary">{pkg.price}</span>
               </div>
               <ul className="space-y-3 mb-6">
