@@ -14,11 +14,7 @@ const Footer = () => {
           <a href="#pricing" className="text-background/60 hover:text-primary text-sm">Pricing</a>
           <a href="#contact" className="text-background/60 hover:text-primary text-sm">Contact</a>
         </div>
-        <div className="border-t border-background/10 pt-6">
-          <p className="text-background/40 text-xs flex items-center justify-center gap-1">
-            Made with <Heart size={12} className="text-primary" /> DEMO Pet Shop, Spa & Hotel © 2025
-          </p>
-        </div>
+        
       </div>
     </footer>
   );
