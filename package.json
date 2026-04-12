@@ -3,7 +3,7 @@
   "private": true,
   "version": "0.0.0",
   "type": "module",
-  "homepage": "https://demopetshop.github.io",
+  "homepage": "https://planetlt.github.io/demopetshop",
   "scripts": {
     "dev": "vite",
     "build": "vite build",
@@ -13,7 +13,7 @@
     "test": "vitest run",
     "test:watch": "vitest",
     "predeploy": "npm run build",
-    "deploy": "gh-pages -d dist"
+    "deploy": "gh-pages -d dist -r https://github.com/planetlt/demopetshop.git"
   },
   "dependencies": {
     "@hookform/resolvers": "^3.10.0",
@@ -91,4 +91,3 @@
     "vitest": "^3.2.4"
   }
 }
-
